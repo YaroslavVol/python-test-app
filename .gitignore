@@ -1,0 +1,104 @@
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+*.whl
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+.venv
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# ============ Переменные окружения ============
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ============ IDE ============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.code-workspace
+
+# ============ Базы данных ============
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Дампы БД
+*.sql
+!alembic/versions/*.sql
+dump/
+backups/
+
+# ============ Логи ============
+*.log
+logs/
+log/
+
+# ============ Docker ============
+.docker/
+docker-compose.override.yml
+
+# ============ Тестирование ============
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ============ OS ============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============ Кэш и временные файлы ============
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# ============ Alembic (только кэш) ============
+alembic/versions/*.pyc
+
+# ============ Документация (опционально) ============
+# docs/_build/
+# site/
+
+# ============ CI/CD ============
+.github/
+.gitlab-ci.yml
+Jenkinsfile
